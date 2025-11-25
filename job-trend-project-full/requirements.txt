@@ -1,0 +1,8 @@
+beautifulsoup4
+requests
+tqdm
+pandas
+konlpy
+scikit-learn
+streamlit
+plotly

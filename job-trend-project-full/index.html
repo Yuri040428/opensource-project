@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>실시간 채용 트렌드 분석 대시보드</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #f3f4f6;
+    }
+
+    /* NAVIGATION BAR */
+    .navbar {
+      background: #4f46e5;
+      color: white;
+      padding: 16px 30px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    /* MAIN WRAPPER */
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    /* CARD */
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #111827;
+      font-size: 22px;
+    }
+
+    /* SEARCH BAR */
+    .search-box input {
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      font-size: 16px;
+    }
+
+    /* FILTER BUTTONS */
+    .filter-row {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter {
+      padding: 10px 16px;
+      background: #e0e7ff;
+      color: #4338ca;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      border: 1px solid #c7d2fe;
+    }
+    .filter:hover {
+      background: #c7d2fe;
+    }
+
+    /* TAG CLOUD */
+    .keyword-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: #4f46e5;
+      color: white;
+      padding: 8px 14px;
+      font-size: 14px;
+      border-radius: 8px;
+    }
+
+    /* Graph Placeholder */
+    .graph-box {
+      width: 100%;
+      height: 300px;
+      background: #e5e7eb;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #6b7280;
+      font-size: 18px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      h2 {
+        font-size: 18px;
+      }
+      .tag, .filter {
+        font-size: 12px;
+        padding: 6px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="navbar">
+    📊 실시간 채용 트렌드 분석
+  </div>
+
+  <div class="container">
+
+    <!-- SEARCH -->
+    <div class="card">
+      <h2>🔍 채용 공고 검색</h2>
+      <div class="search-box">
+        <input type="text" placeholder="예: 데이터 분석, 프론트엔드, AI 등 키워드 입력">
+      </div>
+      <div class="filter-row">
+        <div class="filter">IT·개발</div>
+        <div class="filter">데이터 분석</div>
+        <div class="filter">AI/머신러닝</div>
+        <div class="filter">마케팅</div>
+        <div class="filter">디자인</div>
+        <div class="filter">경영/기획</div>
+      </div>
+    </div>
+
+    <!-- KEYWORDS -->
+    <div class="card">
+      <h2>🔥 TOP 20 인기 키워드</h2>
+
+      <div class="keyword-box">
+        <div class="tag">Python</div>
+        <div class="tag">SQL</div>
+        <div class="tag">React</div>
+        <div class="tag">데이터분석</div>
+        <div class="tag">AI</div>
+        <div class="tag">머신러닝</div>
+        <div class="tag">백엔드</div>
+        <div class="tag">프론트엔드</div>
+        <div class="tag">Django</div>
+        <div class="tag">Flask</div>
+        <div class="tag">TensorFlow</div>
+      </div>
+    </div>
+
+    <!-- GRAPH -->
+    <div class="card">
+      <h2>📈 기술 트렌드 변화 그래프</h2>
+      <div class="graph-box">
+        그래프 영역 (JS 또는 PNG 대체 가능)
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="card">
+      <h2>📝 AI 자동 분석 요약</h2>
+      <p>
+        최근 30일간 채용 데이터 분석 결과, 데이터·AI 직군의 신규 채용 공고 증가율이 가장 높았습니다.
+        Python, SQL 기반의 데이터 엔지니어링 역량 수요가 지속적으로 증가하고 있으며,
+        AI·머신러닝 관련 기술 키워드가 빠르게 상위권으로 올라오고 있습니다.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
